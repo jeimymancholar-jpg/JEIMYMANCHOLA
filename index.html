@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recordatorio de Medicamentos</title>
+
+    <!-- Conexión con el archivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+            <h1>💊 Recordatorio de Medicamentos</h1>
+            <p>Organiza tus medicamentos y recibe recordatorios a tiempo.</p>
+        </header>
+
+        <main>
+
+            <!-- Formulario para agregar medicamentos -->
+            <section class="formulario">
+
+                <h2>Agregar medicamento</h2>
+
+                <form id="formMedicamento">
+
+                    <div class="campo">
+                        <label for="nombre">Nombre del medicamento</label>
+                        <input 
+                            type="text" 
+                            id="nombre" 
+                            placeholder="Ejemplo: Acetaminofén"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="dosis">Dosis o indicación</label>
+                        <input 
+                            type="text" 
+                            id="dosis" 
+                            placeholder="Ejemplo: 1 tableta"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="hora">Hora</label>
+                        <input 
+                            type="time" 
+                            id="hora"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="frecuencia">Frecuencia</label>
+                        <select id="frecuencia">
+                            <option value="Todos los días">Todos los días</option>
+                            <option value="Cada 8 horas">Cada 8 horas</option>
+                            <option value="Cada 12 horas">Cada 12 horas</option>
+                            <option value="Una vez al día">Una vez al día</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="notas">Notas</label>
+                        <textarea 
+                            id="notas" 
+                            placeholder="Ejemplo: Tomar después de comer"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-agregar">
+                        + Agregar recordatorio
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- Lista de medicamentos registrados -->
+            <section class="lista">
+
+                <h2>💊 Mis medicamentos</h2>
+
+                <div id="listaMedicamentos">
+
+                    <p class="mensaje-vacio">
+                        Aún no tienes medicamentos registrados.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Conexión con JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

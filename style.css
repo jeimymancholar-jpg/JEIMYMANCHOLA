@@ -1,0 +1,213 @@
+/* ================================
+   ESTILOS GENERALES
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f8;
+    color: #333;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+/* ================================
+   CONTENEDOR PRINCIPAL
+================================ */
+
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ================================
+   ENCABEZADO
+================================ */
+
+header {
+    background: linear-gradient(135deg, #7654c4, #9b72e8);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* ================================
+   CONTENIDO PRINCIPAL
+================================ */
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* ================================
+   TARJETAS
+================================ */
+
+.formulario,
+.lista {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.formulario h2,
+.lista h2 {
+    color: #7654c4;
+    margin-bottom: 22px;
+}
+
+/* ================================
+   CAMPOS DEL FORMULARIO
+================================ */
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #555;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #8b62d1;
+    box-shadow: 0 0 5px rgba(139, 98, 209, 0.3);
+}
+
+.campo textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* ================================
+   BOTÓN AGREGAR
+================================ */
+
+.btn-agregar {
+    width: 100%;
+    background: #7654c4;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-agregar:hover {
+    background: #5e3da8;
+    transform: translateY(-2px);
+}
+
+/* ================================
+   LISTA DE MEDICAMENTOS
+================================ */
+
+.mensaje-vacio {
+    text-align: center;
+    color: #888;
+    padding: 30px 10px;
+}
+
+.medicamento {
+    background: #f8f6ff;
+    border-left: 5px solid #7654c4;
+    padding: 16px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.medicamento h3 {
+    color: #7654c4;
+    margin-bottom: 10px;
+}
+
+.medicamento p {
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.hora {
+    font-size: 20px;
+    font-weight: bold;
+    color: #7654c4;
+}
+
+/* ================================
+   BOTÓN ELIMINAR
+================================ */
+
+.btn-eliminar {
+    margin-top: 12px;
+    background: #e85b68;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    background: #c94450;
+}
+
+/* ================================
+   DISEÑO PARA CELULARES
+================================ */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+}
